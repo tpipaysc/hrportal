@@ -1,0 +1,28 @@
+[28-Nov-2025 05:34:59 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[28-Nov-2025 05:34:59 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[28-Nov-2025 05:34:59 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[28-Nov-2025 05:34:59 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:44:20 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:47:27 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:47:41 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:47:41 UTC] PHP Warning:  copy(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in Command line code on line 1
+[19-Dec-2025 09:47:41 UTC] PHP Warning:  copy(https://getcomposer.org/installer): Failed to open stream: no suitable wrapper could be found in Command line code on line 1
+[19-Dec-2025 09:50:43 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:50:55 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:50:56 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:51:13 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Dec-2025 09:51:13 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[06-Feb-2026 06:05:10 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[06-Feb-2026 10:06:57 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[06-Feb-2026 10:06:57 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:22:30 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:22:31 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:23:09 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:29:05 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:31:29 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:31:30 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:31:48 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 08:39:50 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 10:10:14 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[10-Feb-2026 10:15:12 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
+[19-Feb-2026 06:56:07 UTC] PHP Warning:  Module "redis" is already loaded in Unknown on line 0
